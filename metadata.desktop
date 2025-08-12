@@ -1,0 +1,17 @@
+[SddmGreeterTheme]
+Name=godlike
+Description=godlike
+Author=Davide Listello
+Copyright=
+License=GPL3
+Type=sddm-theme
+Version=4.1
+Website=https://github.com/listellodavide/godlike
+Screenshot=preview.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+TranslationsDirectory=translations
+Email=davide.listello@gmail.com
+Theme-Id=Psion
+Theme-API=2.0
+QtVersion=6

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="104"
+   height="104"
+   viewBox="0 0 104 104"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   sodipodi:docname="dummy.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#d1d1d1"
+     bordercolor="#111111"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="4"
+     inkscape:cx="17.625"
+     inkscape:cy="56.375"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g2"
+       transform="matrix(0.54867633,0,0,0.54532069,-46.539385,-16.629285)"
+       style="stroke:#000000;stroke-width:1.82817;opacity:0.5">
+      <circle
+         style="fill:none;stroke:#000000;stroke-width:5.4845;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         id="circle2"
+         cx="181.41733"
+         cy="89.556252"
+         r="38" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:5.4845;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         id="path2"
+         sodipodi:type="arc"
+         sodipodi:cx="181.41733"
+         sodipodi:cy="206.55624"
+         sodipodi:rx="76"
+         sodipodi:ry="76"
+         sodipodi:start="3.1415927"
+         sodipodi:end="0"
+         sodipodi:arc-type="arc"
+         d="m 105.41733,206.55624 a 76,76 0 0 1 76,-76 76,76 0 0 1 76,76"
+         sodipodi:open="true" />
+    </g>
+    <g
+       id="g1"
+       transform="matrix(0.54867633,0,0,0.54532069,-47.539394,-17.629339)"
+       style="stroke-width:1.82817">
+      <circle
+         style="fill:none;stroke:#817563;stroke-width:5.4845;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         id="path1"
+         cx="181.41733"
+         cy="89.556252"
+         r="38" />
+      <path
+         style="fill:none;stroke:#817563;stroke-width:5.4845;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         id="circle1"
+         sodipodi:type="arc"
+         sodipodi:cx="181.41733"
+         sodipodi:cy="206.55624"
+         sodipodi:rx="76"
+         sodipodi:ry="76"
+         sodipodi:start="3.1415927"
+         sodipodi:end="0"
+         sodipodi:arc-type="arc"
+         d="m 105.41733,206.55624 a 76,76 0 0 1 76,-76 76,76 0 0 1 76,76"
+         sodipodi:open="true" />
+    </g>
+  </g>
+</svg>
